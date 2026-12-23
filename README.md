@@ -6,7 +6,9 @@ Aplikasi web interaktif berbasis Streamlit untuk memprediksi status *survival* p
 - Aplikasi Streamlit: https://uas-sistem-cerdas-seer-fbhf4d35ynxznehvlfzrdo.streamlit.app
 
 ## Tampilan Aplikasi
-*(Seret/unggah screenshot antarmuka Streamlit di bagian ini agar tampilan UI langsung terlihat di GitHub)*
+<img width="1918" height="1089" alt="Streamlit" src="https://github.com/user-attachments/assets/0df53b4f-f08b-40f3-8a71-6ac24b04321d" /> ##Prediksi Pasien
+<img width="1919" height="963" alt="streamlitt" src="https://github.com/user-attachments/assets/4851fd11-70ba-474a-9af0-5e04bb97e486" /> ##Komparasi Evaluasi Model
+
 
 ## Ringkasan Metodologi
 - **Dataset:** SEER Breast Cancer Dataset dari Kaggle (`reihanenamdari/breast-cancer`), `Breast_Cancer.csv` berjumlah 4.024 baris dengan distribusi kelas tidak seimbang (84,69% *Alive*, 15,31% *Dead*).
